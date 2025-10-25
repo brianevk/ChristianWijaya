@@ -1,0 +1,91 @@
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background-color: #f9f9f9;
+  color: #222;
+
+}
+
+main {
+  max-width: 1200px;
+  margin: 30px auto;
+  padding: 0 20px;
+}
+
+h1 {
+  text-align: center;
+  margin-bottom: 30px;
+  color: #222;
+  font-weight: 700;
+}
+
+.productContainer {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 2fr));
+  gap: 25px;
+}
+
+.centerContainer{
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.productCard {
+  background: #fff;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgb(0 0 0 / 0.1);
+  padding: 15px;
+  cursor: pointer;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.productCard:hover,
+.productCard:focus {
+  outline: none;
+  transform: translateY(-8px);
+  box-shadow: 0 8px 20px rgb(0 0 0 / 0.15);
+}
+
+.productCard img {
+  width: 100%;       
+  aspect-ratio: 1 / 1; 
+  object-fit: cover; 
+  border-radius: 10px;
+  margin-bottom: 15px;
+}
+
+.productCard h3 {
+  margin: 0 0 8px 0;
+  font-size: 1.2rem;
+  color: #222;
+  text-align: center;
+}
+
+.productCard p {
+  margin: 0;
+  font-weight: 600;
+  color: #ff5722;
+  font-size: 1rem;
+}
+
+.productCard {
+  outline: none;
+}
+
+.productCard:focus-visible {
+  box-shadow: 0 0 0 3px #ff5722;
+}
+
+
+@media (max-width: 768px) {
+  .productCard h3 {
+    font-size: 1rem;
+  }
+
+  .productCard p {
+    font-size: 0.9rem;
+  }
+}

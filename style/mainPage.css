@@ -1,0 +1,149 @@
+.generalInfo {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 400px;
+  gap: 40px;
+
+  padding: 0 20px;
+  flex-wrap: wrap;
+}
+
+.homeContainer {
+  align-items: center;
+  gap: 100px;
+  justify-content: center;
+  flex-direction: row;
+  height: 50vw;
+}
+
+.textInfo {
+  max-width: 400px;
+  flex: 1 1 300px;
+  margin-top: 90px;
+}
+
+.textInfo p {
+  font-family: Georgia, 'Times New Roman', Times, serif;
+  color: black;
+  font-size: 50px;
+  text-decoration: bold;
+  line-height: 1.3;
+  margin-bottom: 20px;
+}
+
+.shopNow {
+  width: 200px;
+  height: 45px;
+  background-color: #C27C51;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 16px;
+}
+
+.carouselContainer {
+  margin-top: 100PX;
+  flex: 1 1 350px;
+  max-width: 400px;
+}
+
+.carousel {
+  position: relative;
+  width: 100%;
+  height: 300px;
+  border-radius: 12px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  background: white;
+  padding: 15px;
+}
+
+.carousel img {
+  width: 100%;
+  height: 180px;
+  object-fit: contain;
+  background-color: #fff;
+  border-radius: 12px;
+}
+
+.carousel-controls {
+  margin-top: 10px;
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+}
+
+.carousel-controls button {
+  background: #C27C51;
+  border: none;
+  color: white;
+  font-size: 1.2rem;
+  padding: 5px 12px;
+  border-radius: 6px;
+  cursor: pointer;
+  user-select: none;
+  transition: background-color 0.3s ease;
+}
+
+.carousel-controls button:hover {
+  background-color: #9B5E30;
+}
+
+.productInfo {
+  margin-top: 15px;
+  text-align: center;
+}
+
+.productInfo h3 {
+  margin: 0;
+  font-size: 20px;
+  color: #222;
+}
+
+.productInfo p {
+  margin: 4px 0 0 0;
+  font-weight: 600;
+  color: #C27C51;
+  font-size: 18px;
+}
+
+
+@media (max-width: 768px) {
+  .homeContainer {
+    height: 130vw;
+    /* overflow-y: ; */
+  }
+
+
+  .carouselContainer,
+  .textInfo {
+    max-width: 40%;
+    flex: 1 1 100%;
+  }
+
+  .carousel {
+    height: 280px;
+  }
+
+  .carousel img {
+    height: 160px;
+  }
+}
+
+.gap {
+  width: 100px;
+}
+
+.carousel img {
+  transition: opacity 0.5s ease-in-out;
+  opacity: 1;
+}
+
+.fade {
+  opacity: 0;
+}

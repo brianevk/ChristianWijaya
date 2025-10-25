@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CHW</title>
+  <link rel="stylesheet" href="./style/events.css" />
+  <link rel="stylesheet" href="./style/add.css">
+  <script src="./script/loadNavbar.js" defer></script>
+  <script src="./script/eventValidation.js" defer></script>
+</head>
+
+<body>
+  <div id="navBar"></div>
+
+  <div class="container">
+
+    <div class="eventFormContainer">
+      <h1> Become Our Model</h1>
+      <br>
+      <form id="modelForm">
+        <label>
+          Full Name:
+          <input type="text" id="fullName" />
+        </label>
+
+        <label>
+          Email Address:
+          <input type="email" id="email" />
+        </label>
+
+        <label>
+          Birth Date:
+          <input type="date" id="birthDate" />
+        </label>
+
+        <div class="genderGroup">
+          <p>Gender:</p>
+          <br>
+          <label><input type="radio" name="gender" value="Male" /> Male</label>
+          <label><input type="radio" name="gender" value="Female" /> Female</label>
+        </div>
+
+        <label class="terms">
+          <input type="checkbox" id="terms" /> I agree to the terms and conditions
+        </label>
+
+        <button type="submit">Submit</button>
+        <p id="errorMessage" class="error"></p>
+      </form>
+    </div>
+  </div>
+
+  <div id="footer"></div>
+</body>
+
+</html>

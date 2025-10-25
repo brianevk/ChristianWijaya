@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CHW</title>
+  <link rel="stylesheet" href="./style/productInfo.css" />
+  <script src="./script/loadNavbar.js" defer></script>
+  <link rel="stylesheet" href="./style/add.css">
+  <link rel="stylesheet" href="./style/productInfo.css">
+  <script src="./script/productInfo.js" defer></script>
+
+
+
+</head>
+
+<body>
+  <div id="navBar"></div>
+
+  <div class="productDetailContainer">
+    <div class="imageSection">
+      <img id="productImage" src="" alt="Product Image" />
+    </div>
+    <div class="infoSection">
+      <h2 id="productName">Product Name</h2>
+      <p id="productPrice">Price</p>
+      <p id="productDesc">This is a high-quality product that matches your style and comfort.</p>
+
+
+
+      <div class="quantitySection">
+        <label for="quantityValue">Quantity:</label>
+        <div class="quantityControls">
+          <div class="quantityInput">
+            <button class="quantityBtn" id="decreaseBtn">-</button>
+            <input type="number" id="quantityValue" value="1" min="1" max="99" readonly>
+            <button class="quantityBtn" id="increaseBtn">+</button>
+          </div>
+        </div>
+      </div>
+
+
+      <div class="buttonSection">
+        <button class="actionBtn addToCartBtn" id="addToCartBtn">
+          Add to Cart
+        </button>
+        <button class="actionBtn orderNowBtn" id="orderNowBtn">
+          Order Now
+        </button>
+      </div>
+
+
+
+
+
+      <a href="./products.html">
+        <button>← Back to Products</button>
+
+      </a>
+    </div>
+
+  </div>
+  
+  <div class="gap" style="height: 200px;"></div>
+
+  <div id="footer"></div>
+</body>
+
+</html>
